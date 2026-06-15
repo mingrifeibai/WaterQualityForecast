@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+lightgbm
+shap
+statsmodels
+scipy
+tensorflow
+openpyxl
+xlrd
